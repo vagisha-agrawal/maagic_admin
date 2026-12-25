@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2544" />
+      <stop offset="100%" stop-color="#1e457a" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)" />
+  <rect x="44" y="44" width="424" height="424" rx="68" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="6" />
+  <path d="M256 106 L372 152 V246 C372 324 322 378 256 408 C190 378 140 324 140 246 V152 Z" fill="#ffffff" fill-opacity="0.08" stroke="#f59e0b" stroke-width="8" stroke-linejoin="round" />
+  <text x="256" y="274" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="136" fill="#ffffff" letter-spacing="-4">M</text>
+  <text x="256" y="346" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-weight="700" font-size="34" fill="#fbbf24" letter-spacing="6">MAAGIC</text>
+</svg>
